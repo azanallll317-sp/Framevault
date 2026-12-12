@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRAMEVAULT</title>
+    <link rel="shortcut icon" href="favicon-20261124083847.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<header class="site-header">
+    <div class="brand">
+        <div class="brand-mark">
+            <span>F</span><span>V</span>
+        </div>
+
+        <div class="brand-info">
+            <h1>FRAMEVAULT</h1>
+            <p>Every Picture Has a Story.</p>
+        </div>
+    </div>
+
+    <div class="brand-credit">
+        DESIGNED & DEVELOPED BY <span>AZAN</span>
+    </div>
+</header>
+
+    <main>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="water">Water</button>
+            <button class="filter-btn" data-filter="mountains">Mountains</button>
+        </div>
+
+        <section class="gallery">
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Nature">
+            </div>
+
+            <div class="gallery-item" data-category="water">
+                <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600" alt="Ocean">
+            </div>
+
+            <div class="gallery-item" data-category="mountains">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Mountain">
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600" alt="Landscape">
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600" alt="Sunrise">
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Forest">
+            </div>
+        </section>
+    </main>
+
+
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" id="closeBtn">&times;</button>
+
+        <button class="prev-btn" id="prevBtn">&#10094;</button>
+
+        <img src="" alt="Preview" id="lightboxImg">
+
+        <button class="next-btn" id="nextBtn">&#10095;</button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
